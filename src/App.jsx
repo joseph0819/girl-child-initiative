@@ -314,8 +314,8 @@ export default function App() {
           We’re looking for collaborators—schools, youth groups, faith-based orgs, and volunteers who want to reach real girls with real value. Even notebooks, snacks, and 1-hour visits go a long way.
         </p>
         <div className="space-y-2 text-lg text-gray-700 mb-8">
-          <p>📧 <a href="mailto:your-email@example.com" className="text-blue-600 underline">your-email@example.com</a></p>
-          <p>📲 <a href="https://instagram.com/ProjectGirlCare" className="text-blue-600 underline">@ProjectGirlCare</a></p>
+          <p>📧 <a href="mailto:your-email@example.com" className="text-blue-600 underline">projectgirlcare@gmail.com</a></p>
+          
         </div>
         <div className="flex flex-wrap gap-4">
           <button className="bg-blue-700 text-white px-6 py-3 rounded-xl hover:bg-blue-800 font-semibold shadow-md">
@@ -331,14 +331,7 @@ export default function App() {
       <footer className="bg-gray-100 py-10">
         <div className="max-w-6xl mx-auto px-6 text-center text-gray-600 text-sm">
           <p className="mb-4">© 2025 Project GirlCare</p>
-          <div className="flex justify-center gap-6 text-xl">
-            <a href="https://instagram.com/ProjectGirlCare" target="_blank" rel="noreferrer" aria-label="Instagram" className="hover:text-blue-600">
-              <FaInstagram />
-            </a>
-            <a href="https://wa.me/yourwhatsapplink" target="_blank" rel="noreferrer" aria-label="WhatsApp" className="hover:text-green-600">
-              <FaWhatsapp />
-            </a>
-          </div>
+          
           <p className="mt-4 text-xs">Based in Abuja. One girl, one school, one future at a time.</p>
         </div>
       </footer>
